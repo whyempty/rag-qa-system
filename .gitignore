@@ -1,0 +1,6 @@
+# 敏感与运行时文件
+.env
+data/kb.db
+__pycache__/
+*.pyc
+.DS_Store

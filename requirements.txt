@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+openai
+httpx
+python-dotenv
+# 向量检索（轻量方案，无需额外服务）
+# embedding 用智谱 API 的 embedding-3；本地余弦相似度用 numpy
+numpy
